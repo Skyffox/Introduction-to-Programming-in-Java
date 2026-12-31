@@ -1,0 +1,39 @@
+# Deze layout kom je veel tegen bij kortstepadproblemen. Duurde een tijdje om in
+# te typen zeg.
+
+vertex start 100.0 400.0
+vertex a1 250.0 550.0
+vertex a2 250.0 400.0
+vertex a3 250.0 250.0
+vertex b1 400.0 550.0
+vertex b2 400.0 400.0
+vertex b3 400.0 250.0
+vertex c1 550.0 550.0
+vertex c2 550.0 400.0
+vertex c3 550.0 250.0
+vertex end 700.0 400.0
+
+edge start a1 18.0
+edge start a2 10.0
+edge start a3 14.0
+edge a1 a2 10.0
+edge a2 a3 2.0
+edge a1 b1 22.0
+edge a1 b2 2.0
+edge a2 b2 14.0
+edge a3 b2 10.0
+edge a3 b3 22.0
+edge b1 b2 22.0
+edge b2 b3 40.0
+edge b1 c1 2.0
+edge b1 c2 6.0
+edge b2 c2 14.0
+edge b2 c3 18.0
+edge b3 c3 2.0
+edge c1 c2 2.0
+edge c2 c3 14.0
+edge c1 end 22.0
+edge c2 end 6.0
+edge c3 end 10.0
+
+vehicle start end

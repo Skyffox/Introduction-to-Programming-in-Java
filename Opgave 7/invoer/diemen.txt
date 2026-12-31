@@ -1,0 +1,199 @@
+# Weer een willekeurig gegenereerde kaart.
+
+vertex a 296.42 72.52
+vertex b 98.71 649.28
+vertex c 334.85 121.55
+vertex d 55.36 502.46
+vertex e 55.15 360.18
+vertex f 143.10 262.47
+vertex g 236.55 91.64
+vertex h 540.72 596.38
+vertex i 231.70 649.41
+vertex j 695.78 638.76
+vertex k 392.27 596.52
+vertex l 55.97 383.89
+vertex m 145.19 406.52
+vertex n 353.59 110.24
+vertex o 215.10 450.46
+vertex p 135.51 150.00
+vertex q 195.99 293.98
+vertex r 162.58 396.75
+vertex s 531.98 611.13
+vertex t 679.31 712.50
+edge i k 6.35
+edge i b 7.04
+edge k i 10.32
+edge k s 9.77
+edge k h 30.96
+edge l f 13.59
+edge l d 11.83
+edge l q 34.65
+edge l m 30.74
+edge l r 21.93
+edge l o 27.39
+edge l e 26.27
+edge f l 9.36
+edge f p 16.03
+edge f q 23.31
+edge f m 28.88
+edge f r 17.83
+edge f e 12.28
+edge c n 24.54
+edge c g 14.05
+edge c a 22.37
+edge s k 22.77
+edge s t 8.12
+edge s j 18.80
+edge s h 2.40
+edge p f 25.83
+edge p q 32.74
+edge p g 14.27
+edge p a 29.63
+edge d l 14.05
+edge d b 9.78
+edge d m 10.54
+edge d r 9.93
+edge d o 8.56
+edge d e 24.17
+edge b i 28.88
+edge b d 26.94
+edge q l 13.23
+edge q f 8.60
+edge q p 16.58
+edge q m 23.72
+edge q r 12.00
+edge q o 4.37
+edge q e 31.66
+edge t s 13.46
+edge t j 23.41
+edge m l 5.87
+edge m f 28.14
+edge m d 26.67
+edge m q 6.78
+edge m r 20.29
+edge m o 6.58
+edge m e 34.00
+edge n c 6.64
+edge n g 17.49
+edge n a 26.13
+edge r l 2.62
+edge r f 29.48
+edge r d 14.00
+edge r q 24.08
+edge r m 20.31
+edge r o 22.81
+edge r e 6.40
+edge o l 20.07
+edge o d 22.02
+edge o q 34.08
+edge o m 9.34
+edge o r 5.19
+edge j s 24.40
+edge j t 13.91
+edge j h 1.31
+edge h k 32.59
+edge h s 16.09
+edge h j 7.05
+edge g c 3.72
+edge g p 33.96
+edge g n 8.16
+edge g a 10.69
+edge e l 31.46
+edge e f 21.44
+edge e d 30.43
+edge e q 16.64
+edge e m 34.65
+edge e r 33.90
+edge a c 3.86
+edge a p 15.01
+edge a n 22.89
+edge a g 18.13
+vehicle k o
+vehicle j f
+vehicle f s
+vehicle j r
+vehicle k n
+vehicle i c
+vehicle d n
+vehicle f l
+vehicle f m
+vehicle i a
+vehicle b m
+vehicle k s
+vehicle g d
+vehicle o b
+vehicle b n
+vehicle e g
+vehicle n c
+vehicle a s
+vehicle q c
+vehicle h b
+vehicle t a
+vehicle m p
+vehicle h o
+vehicle c q
+vehicle a i
+vehicle q r
+vehicle r t
+vehicle i a
+vehicle b k
+vehicle n e
+vehicle n l
+vehicle h b
+vehicle c b
+vehicle f t
+vehicle i i
+vehicle h a
+vehicle b l
+vehicle g a
+vehicle j e
+vehicle i i
+vehicle h g
+vehicle n n
+vehicle q i
+vehicle i l
+vehicle n d
+vehicle t e
+vehicle j h
+vehicle f k
+vehicle i q
+vehicle i c
+vehicle f d
+vehicle k t
+vehicle c e
+vehicle a m
+vehicle d m
+vehicle f t
+vehicle r m
+vehicle n s
+vehicle b a
+vehicle j r
+vehicle j s
+vehicle c s
+vehicle o o
+vehicle j j
+vehicle b k
+vehicle j g
+vehicle i r
+vehicle q t
+vehicle b r
+vehicle j o
+vehicle r c
+vehicle d s
+vehicle o h
+vehicle c o
+vehicle r s
+vehicle a k
+vehicle o o
+vehicle d n
+vehicle b k
+vehicle t i
+vehicle j k
+vehicle d j
+vehicle o h
+vehicle h d
+vehicle n a
+vehicle c l
+vehicle e r
+vehicle i h
+vehicle e c

@@ -1,0 +1,950 @@
+# Taxicab geometry is leuk want het maakt weinig uit welke route je kiest. Lees
+# hier meer over op https://en.wikipedia.org/wiki/Taxicab_geometry.
+
+vertex 0_0 50.00 50.00
+vertex 0_1 50.00 100.00
+vertex 0_2 50.00 150.00
+vertex 0_3 50.00 200.00
+vertex 0_4 50.00 250.00
+vertex 0_5 50.00 300.00
+vertex 0_6 50.00 350.00
+vertex 0_7 50.00 400.00
+vertex 0_8 50.00 450.00
+vertex 0_9 50.00 500.00
+vertex 0_10 50.00 550.00
+vertex 0_11 50.00 600.00
+vertex 0_12 50.00 650.00
+vertex 0_13 50.00 700.00
+vertex 0_14 50.00 750.00
+vertex 1_0 100.00 50.00
+vertex 1_1 100.00 100.00
+vertex 1_2 100.00 150.00
+vertex 1_3 100.00 200.00
+vertex 1_4 100.00 250.00
+vertex 1_5 100.00 300.00
+vertex 1_6 100.00 350.00
+vertex 1_7 100.00 400.00
+vertex 1_8 100.00 450.00
+vertex 1_9 100.00 500.00
+vertex 1_10 100.00 550.00
+vertex 1_11 100.00 600.00
+vertex 1_12 100.00 650.00
+vertex 1_13 100.00 700.00
+vertex 1_14 100.00 750.00
+vertex 2_0 150.00 50.00
+vertex 2_1 150.00 100.00
+vertex 2_2 150.00 150.00
+vertex 2_3 150.00 200.00
+vertex 2_4 150.00 250.00
+vertex 2_5 150.00 300.00
+vertex 2_6 150.00 350.00
+vertex 2_7 150.00 400.00
+vertex 2_8 150.00 450.00
+vertex 2_9 150.00 500.00
+vertex 2_10 150.00 550.00
+vertex 2_11 150.00 600.00
+vertex 2_12 150.00 650.00
+vertex 2_13 150.00 700.00
+vertex 2_14 150.00 750.00
+vertex 3_0 200.00 50.00
+vertex 3_1 200.00 100.00
+vertex 3_2 200.00 150.00
+vertex 3_3 200.00 200.00
+vertex 3_4 200.00 250.00
+vertex 3_5 200.00 300.00
+vertex 3_6 200.00 350.00
+vertex 3_7 200.00 400.00
+vertex 3_8 200.00 450.00
+vertex 3_9 200.00 500.00
+vertex 3_10 200.00 550.00
+vertex 3_11 200.00 600.00
+vertex 3_12 200.00 650.00
+vertex 3_13 200.00 700.00
+vertex 3_14 200.00 750.00
+vertex 4_0 250.00 50.00
+vertex 4_1 250.00 100.00
+vertex 4_2 250.00 150.00
+vertex 4_3 250.00 200.00
+vertex 4_4 250.00 250.00
+vertex 4_5 250.00 300.00
+vertex 4_6 250.00 350.00
+vertex 4_7 250.00 400.00
+vertex 4_8 250.00 450.00
+vertex 4_9 250.00 500.00
+vertex 4_10 250.00 550.00
+vertex 4_11 250.00 600.00
+vertex 4_12 250.00 650.00
+vertex 4_13 250.00 700.00
+vertex 4_14 250.00 750.00
+vertex 5_0 300.00 50.00
+vertex 5_1 300.00 100.00
+vertex 5_2 300.00 150.00
+vertex 5_3 300.00 200.00
+vertex 5_4 300.00 250.00
+vertex 5_5 300.00 300.00
+vertex 5_6 300.00 350.00
+vertex 5_7 300.00 400.00
+vertex 5_8 300.00 450.00
+vertex 5_9 300.00 500.00
+vertex 5_10 300.00 550.00
+vertex 5_11 300.00 600.00
+vertex 5_12 300.00 650.00
+vertex 5_13 300.00 700.00
+vertex 5_14 300.00 750.00
+vertex 6_0 350.00 50.00
+vertex 6_1 350.00 100.00
+vertex 6_2 350.00 150.00
+vertex 6_3 350.00 200.00
+vertex 6_4 350.00 250.00
+vertex 6_5 350.00 300.00
+vertex 6_6 350.00 350.00
+vertex 6_7 350.00 400.00
+vertex 6_8 350.00 450.00
+vertex 6_9 350.00 500.00
+vertex 6_10 350.00 550.00
+vertex 6_11 350.00 600.00
+vertex 6_12 350.00 650.00
+vertex 6_13 350.00 700.00
+vertex 6_14 350.00 750.00
+vertex 7_0 400.00 50.00
+vertex 7_1 400.00 100.00
+vertex 7_2 400.00 150.00
+vertex 7_3 400.00 200.00
+vertex 7_4 400.00 250.00
+vertex 7_5 400.00 300.00
+vertex 7_6 400.00 350.00
+vertex 7_7 400.00 400.00
+vertex 7_8 400.00 450.00
+vertex 7_9 400.00 500.00
+vertex 7_10 400.00 550.00
+vertex 7_11 400.00 600.00
+vertex 7_12 400.00 650.00
+vertex 7_13 400.00 700.00
+vertex 7_14 400.00 750.00
+vertex 8_0 450.00 50.00
+vertex 8_1 450.00 100.00
+vertex 8_2 450.00 150.00
+vertex 8_3 450.00 200.00
+vertex 8_4 450.00 250.00
+vertex 8_5 450.00 300.00
+vertex 8_6 450.00 350.00
+vertex 8_7 450.00 400.00
+vertex 8_8 450.00 450.00
+vertex 8_9 450.00 500.00
+vertex 8_10 450.00 550.00
+vertex 8_11 450.00 600.00
+vertex 8_12 450.00 650.00
+vertex 8_13 450.00 700.00
+vertex 8_14 450.00 750.00
+vertex 9_0 500.00 50.00
+vertex 9_1 500.00 100.00
+vertex 9_2 500.00 150.00
+vertex 9_3 500.00 200.00
+vertex 9_4 500.00 250.00
+vertex 9_5 500.00 300.00
+vertex 9_6 500.00 350.00
+vertex 9_7 500.00 400.00
+vertex 9_8 500.00 450.00
+vertex 9_9 500.00 500.00
+vertex 9_10 500.00 550.00
+vertex 9_11 500.00 600.00
+vertex 9_12 500.00 650.00
+vertex 9_13 500.00 700.00
+vertex 9_14 500.00 750.00
+vertex 10_0 550.00 50.00
+vertex 10_1 550.00 100.00
+vertex 10_2 550.00 150.00
+vertex 10_3 550.00 200.00
+vertex 10_4 550.00 250.00
+vertex 10_5 550.00 300.00
+vertex 10_6 550.00 350.00
+vertex 10_7 550.00 400.00
+vertex 10_8 550.00 450.00
+vertex 10_9 550.00 500.00
+vertex 10_10 550.00 550.00
+vertex 10_11 550.00 600.00
+vertex 10_12 550.00 650.00
+vertex 10_13 550.00 700.00
+vertex 10_14 550.00 750.00
+vertex 11_0 600.00 50.00
+vertex 11_1 600.00 100.00
+vertex 11_2 600.00 150.00
+vertex 11_3 600.00 200.00
+vertex 11_4 600.00 250.00
+vertex 11_5 600.00 300.00
+vertex 11_6 600.00 350.00
+vertex 11_7 600.00 400.00
+vertex 11_8 600.00 450.00
+vertex 11_9 600.00 500.00
+vertex 11_10 600.00 550.00
+vertex 11_11 600.00 600.00
+vertex 11_12 600.00 650.00
+vertex 11_13 600.00 700.00
+vertex 11_14 600.00 750.00
+vertex 12_0 650.00 50.00
+vertex 12_1 650.00 100.00
+vertex 12_2 650.00 150.00
+vertex 12_3 650.00 200.00
+vertex 12_4 650.00 250.00
+vertex 12_5 650.00 300.00
+vertex 12_6 650.00 350.00
+vertex 12_7 650.00 400.00
+vertex 12_8 650.00 450.00
+vertex 12_9 650.00 500.00
+vertex 12_10 650.00 550.00
+vertex 12_11 650.00 600.00
+vertex 12_12 650.00 650.00
+vertex 12_13 650.00 700.00
+vertex 12_14 650.00 750.00
+vertex 13_0 700.00 50.00
+vertex 13_1 700.00 100.00
+vertex 13_2 700.00 150.00
+vertex 13_3 700.00 200.00
+vertex 13_4 700.00 250.00
+vertex 13_5 700.00 300.00
+vertex 13_6 700.00 350.00
+vertex 13_7 700.00 400.00
+vertex 13_8 700.00 450.00
+vertex 13_9 700.00 500.00
+vertex 13_10 700.00 550.00
+vertex 13_11 700.00 600.00
+vertex 13_12 700.00 650.00
+vertex 13_13 700.00 700.00
+vertex 13_14 700.00 750.00
+vertex 14_0 750.00 50.00
+vertex 14_1 750.00 100.00
+vertex 14_2 750.00 150.00
+vertex 14_3 750.00 200.00
+vertex 14_4 750.00 250.00
+vertex 14_5 750.00 300.00
+vertex 14_6 750.00 350.00
+vertex 14_7 750.00 400.00
+vertex 14_8 750.00 450.00
+vertex 14_9 750.00 500.00
+vertex 14_10 750.00 550.00
+vertex 14_11 750.00 600.00
+vertex 14_12 750.00 650.00
+vertex 14_13 750.00 700.00
+vertex 14_14 750.00 750.00
+
+edge 0_0 1_0 13.88
+edge 0_0 0_1 13.88
+edge 0_1 1_1 13.88
+edge 0_1 0_2 13.88
+edge 0_2 1_2 13.88
+edge 0_2 0_3 13.88
+edge 0_3 1_3 13.88
+edge 0_3 0_4 13.88
+edge 0_4 1_4 13.88
+edge 0_4 0_5 13.88
+edge 0_5 1_5 13.88
+edge 0_5 0_6 13.88
+edge 0_6 1_6 13.88
+edge 0_6 0_7 13.88
+edge 0_7 1_7 13.88
+edge 0_7 0_8 13.88
+edge 0_8 1_8 13.88
+edge 0_8 0_9 13.88
+edge 0_9 1_9 13.88
+edge 0_9 0_10 13.88
+edge 0_10 1_10 13.88
+edge 0_10 0_11 13.88
+edge 0_11 1_11 13.88
+edge 0_11 0_12 13.88
+edge 0_12 1_12 13.88
+edge 0_12 0_13 13.88
+edge 0_13 1_13 13.88
+edge 0_13 0_14 13.88
+edge 0_14 1_14 13.88
+edge 1_0 2_0 13.88
+edge 1_0 1_1 13.88
+edge 1_1 2_1 13.88
+edge 1_1 1_2 13.88
+edge 1_2 2_2 13.88
+edge 1_2 1_3 13.88
+edge 1_3 2_3 13.88
+edge 1_3 1_4 13.88
+edge 1_4 2_4 13.88
+edge 1_4 1_5 13.88
+edge 1_5 2_5 13.88
+edge 1_5 1_6 13.88
+edge 1_6 2_6 13.88
+edge 1_6 1_7 13.88
+edge 1_7 2_7 13.88
+edge 1_7 1_8 13.88
+edge 1_8 2_8 13.88
+edge 1_8 1_9 13.88
+edge 1_9 2_9 13.88
+edge 1_9 1_10 13.88
+edge 1_10 2_10 13.88
+edge 1_10 1_11 13.88
+edge 1_11 2_11 13.88
+edge 1_11 1_12 13.88
+edge 1_12 2_12 13.88
+edge 1_12 1_13 13.88
+edge 1_13 2_13 13.88
+edge 1_13 1_14 13.88
+edge 1_14 2_14 13.88
+edge 2_0 3_0 13.88
+edge 2_0 2_1 13.88
+edge 2_1 3_1 13.88
+edge 2_1 2_2 13.88
+edge 2_2 3_2 13.88
+edge 2_2 2_3 13.88
+edge 2_3 3_3 13.88
+edge 2_3 2_4 13.88
+edge 2_4 3_4 13.88
+edge 2_4 2_5 13.88
+edge 2_5 3_5 13.88
+edge 2_5 2_6 13.88
+edge 2_6 3_6 13.88
+edge 2_6 2_7 13.88
+edge 2_7 3_7 13.88
+edge 2_7 2_8 13.88
+edge 2_8 3_8 13.88
+edge 2_8 2_9 13.88
+edge 2_9 3_9 13.88
+edge 2_9 2_10 13.88
+edge 2_10 3_10 13.88
+edge 2_10 2_11 13.88
+edge 2_11 3_11 13.88
+edge 2_11 2_12 13.88
+edge 2_12 3_12 13.88
+edge 2_12 2_13 13.88
+edge 2_13 3_13 13.88
+edge 2_13 2_14 13.88
+edge 2_14 3_14 13.88
+edge 3_0 4_0 13.88
+edge 3_0 3_1 13.88
+edge 3_1 4_1 13.88
+edge 3_1 3_2 13.88
+edge 3_2 4_2 13.88
+edge 3_2 3_3 13.88
+edge 3_3 4_3 13.88
+edge 3_3 3_4 13.88
+edge 3_4 4_4 13.88
+edge 3_4 3_5 13.88
+edge 3_5 4_5 13.88
+edge 3_5 3_6 13.88
+edge 3_6 4_6 13.88
+edge 3_6 3_7 13.88
+edge 3_7 4_7 13.88
+edge 3_7 3_8 13.88
+edge 3_8 4_8 13.88
+edge 3_8 3_9 13.88
+edge 3_9 4_9 13.88
+edge 3_9 3_10 13.88
+edge 3_10 4_10 13.88
+edge 3_10 3_11 13.88
+edge 3_11 4_11 13.88
+edge 3_11 3_12 13.88
+edge 3_12 4_12 13.88
+edge 3_12 3_13 13.88
+edge 3_13 4_13 13.88
+edge 3_13 3_14 13.88
+edge 3_14 4_14 13.88
+edge 4_0 5_0 13.88
+edge 4_0 4_1 13.88
+edge 4_1 5_1 13.88
+edge 4_1 4_2 13.88
+edge 4_2 5_2 13.88
+edge 4_2 4_3 13.88
+edge 4_3 5_3 13.88
+edge 4_3 4_4 13.88
+edge 4_4 5_4 13.88
+edge 4_4 4_5 13.88
+edge 4_5 5_5 13.88
+edge 4_5 4_6 13.88
+edge 4_6 5_6 13.88
+edge 4_6 4_7 13.88
+edge 4_7 5_7 13.88
+edge 4_7 4_8 13.88
+edge 4_8 5_8 13.88
+edge 4_8 4_9 13.88
+edge 4_9 5_9 13.88
+edge 4_9 4_10 13.88
+edge 4_10 5_10 13.88
+edge 4_10 4_11 13.88
+edge 4_11 5_11 13.88
+edge 4_11 4_12 13.88
+edge 4_12 5_12 13.88
+edge 4_12 4_13 13.88
+edge 4_13 5_13 13.88
+edge 4_13 4_14 13.88
+edge 4_14 5_14 13.88
+edge 5_0 6_0 13.88
+edge 5_0 5_1 13.88
+edge 5_1 6_1 13.88
+edge 5_1 5_2 13.88
+edge 5_2 6_2 13.88
+edge 5_2 5_3 13.88
+edge 5_3 6_3 13.88
+edge 5_3 5_4 13.88
+edge 5_4 6_4 13.88
+edge 5_4 5_5 13.88
+edge 5_5 6_5 13.88
+edge 5_5 5_6 13.88
+edge 5_6 6_6 13.88
+edge 5_6 5_7 13.88
+edge 5_7 6_7 13.88
+edge 5_7 5_8 13.88
+edge 5_8 6_8 13.88
+edge 5_8 5_9 13.88
+edge 5_9 6_9 13.88
+edge 5_9 5_10 13.88
+edge 5_10 6_10 13.88
+edge 5_10 5_11 13.88
+edge 5_11 6_11 13.88
+edge 5_11 5_12 13.88
+edge 5_12 6_12 13.88
+edge 5_12 5_13 13.88
+edge 5_13 6_13 13.88
+edge 5_13 5_14 13.88
+edge 5_14 6_14 13.88
+edge 6_0 7_0 13.88
+edge 6_0 6_1 13.88
+edge 6_1 7_1 13.88
+edge 6_1 6_2 13.88
+edge 6_2 7_2 13.88
+edge 6_2 6_3 13.88
+edge 6_3 7_3 13.88
+edge 6_3 6_4 13.88
+edge 6_4 7_4 13.88
+edge 6_4 6_5 13.88
+edge 6_5 7_5 13.88
+edge 6_5 6_6 13.88
+edge 6_6 7_6 13.88
+edge 6_6 6_7 13.88
+edge 6_7 7_7 13.88
+edge 6_7 6_8 13.88
+edge 6_8 7_8 13.88
+edge 6_8 6_9 13.88
+edge 6_9 7_9 13.88
+edge 6_9 6_10 13.88
+edge 6_10 7_10 13.88
+edge 6_10 6_11 13.88
+edge 6_11 7_11 13.88
+edge 6_11 6_12 13.88
+edge 6_12 7_12 13.88
+edge 6_12 6_13 13.88
+edge 6_13 7_13 13.88
+edge 6_13 6_14 13.88
+edge 6_14 7_14 13.88
+edge 7_0 8_0 13.88
+edge 7_0 7_1 13.88
+edge 7_1 8_1 13.88
+edge 7_1 7_2 13.88
+edge 7_2 8_2 13.88
+edge 7_2 7_3 13.88
+edge 7_3 8_3 13.88
+edge 7_3 7_4 13.88
+edge 7_4 8_4 13.88
+edge 7_4 7_5 13.88
+edge 7_5 8_5 13.88
+edge 7_5 7_6 13.88
+edge 7_6 8_6 13.88
+edge 7_6 7_7 13.88
+edge 7_7 8_7 13.88
+edge 7_7 7_8 13.88
+edge 7_8 8_8 13.88
+edge 7_8 7_9 13.88
+edge 7_9 8_9 13.88
+edge 7_9 7_10 13.88
+edge 7_10 8_10 13.88
+edge 7_10 7_11 13.88
+edge 7_11 8_11 13.88
+edge 7_11 7_12 13.88
+edge 7_12 8_12 13.88
+edge 7_12 7_13 13.88
+edge 7_13 8_13 13.88
+edge 7_13 7_14 13.88
+edge 7_14 8_14 13.88
+edge 8_0 9_0 13.88
+edge 8_0 8_1 13.88
+edge 8_1 9_1 13.88
+edge 8_1 8_2 13.88
+edge 8_2 9_2 13.88
+edge 8_2 8_3 13.88
+edge 8_3 9_3 13.88
+edge 8_3 8_4 13.88
+edge 8_4 9_4 13.88
+edge 8_4 8_5 13.88
+edge 8_5 9_5 13.88
+edge 8_5 8_6 13.88
+edge 8_6 9_6 13.88
+edge 8_6 8_7 13.88
+edge 8_7 9_7 13.88
+edge 8_7 8_8 13.88
+edge 8_8 9_8 13.88
+edge 8_8 8_9 13.88
+edge 8_9 9_9 13.88
+edge 8_9 8_10 13.88
+edge 8_10 9_10 13.88
+edge 8_10 8_11 13.88
+edge 8_11 9_11 13.88
+edge 8_11 8_12 13.88
+edge 8_12 9_12 13.88
+edge 8_12 8_13 13.88
+edge 8_13 9_13 13.88
+edge 8_13 8_14 13.88
+edge 8_14 9_14 13.88
+edge 9_0 10_0 13.88
+edge 9_0 9_1 13.88
+edge 9_1 10_1 13.88
+edge 9_1 9_2 13.88
+edge 9_2 10_2 13.88
+edge 9_2 9_3 13.88
+edge 9_3 10_3 13.88
+edge 9_3 9_4 13.88
+edge 9_4 10_4 13.88
+edge 9_4 9_5 13.88
+edge 9_5 10_5 13.88
+edge 9_5 9_6 13.88
+edge 9_6 10_6 13.88
+edge 9_6 9_7 13.88
+edge 9_7 10_7 13.88
+edge 9_7 9_8 13.88
+edge 9_8 10_8 13.88
+edge 9_8 9_9 13.88
+edge 9_9 10_9 13.88
+edge 9_9 9_10 13.88
+edge 9_10 10_10 13.88
+edge 9_10 9_11 13.88
+edge 9_11 10_11 13.88
+edge 9_11 9_12 13.88
+edge 9_12 10_12 13.88
+edge 9_12 9_13 13.88
+edge 9_13 10_13 13.88
+edge 9_13 9_14 13.88
+edge 9_14 10_14 13.88
+edge 10_0 11_0 13.88
+edge 10_0 10_1 13.88
+edge 10_1 11_1 13.88
+edge 10_1 10_2 13.88
+edge 10_2 11_2 13.88
+edge 10_2 10_3 13.88
+edge 10_3 11_3 13.88
+edge 10_3 10_4 13.88
+edge 10_4 11_4 13.88
+edge 10_4 10_5 13.88
+edge 10_5 11_5 13.88
+edge 10_5 10_6 13.88
+edge 10_6 11_6 13.88
+edge 10_6 10_7 13.88
+edge 10_7 11_7 13.88
+edge 10_7 10_8 13.88
+edge 10_8 11_8 13.88
+edge 10_8 10_9 13.88
+edge 10_9 11_9 13.88
+edge 10_9 10_10 13.88
+edge 10_10 11_10 13.88
+edge 10_10 10_11 13.88
+edge 10_11 11_11 13.88
+edge 10_11 10_12 13.88
+edge 10_12 11_12 13.88
+edge 10_12 10_13 13.88
+edge 10_13 11_13 13.88
+edge 10_13 10_14 13.88
+edge 10_14 11_14 13.88
+edge 11_0 12_0 13.88
+edge 11_0 11_1 13.88
+edge 11_1 12_1 13.88
+edge 11_1 11_2 13.88
+edge 11_2 12_2 13.88
+edge 11_2 11_3 13.88
+edge 11_3 12_3 13.88
+edge 11_3 11_4 13.88
+edge 11_4 12_4 13.88
+edge 11_4 11_5 13.88
+edge 11_5 12_5 13.88
+edge 11_5 11_6 13.88
+edge 11_6 12_6 13.88
+edge 11_6 11_7 13.88
+edge 11_7 12_7 13.88
+edge 11_7 11_8 13.88
+edge 11_8 12_8 13.88
+edge 11_8 11_9 13.88
+edge 11_9 12_9 13.88
+edge 11_9 11_10 13.88
+edge 11_10 12_10 13.88
+edge 11_10 11_11 13.88
+edge 11_11 12_11 13.88
+edge 11_11 11_12 13.88
+edge 11_12 12_12 13.88
+edge 11_12 11_13 13.88
+edge 11_13 12_13 13.88
+edge 11_13 11_14 13.88
+edge 11_14 12_14 13.88
+edge 12_0 13_0 13.88
+edge 12_0 12_1 13.88
+edge 12_1 13_1 13.88
+edge 12_1 12_2 13.88
+edge 12_2 13_2 13.88
+edge 12_2 12_3 13.88
+edge 12_3 13_3 13.88
+edge 12_3 12_4 13.88
+edge 12_4 13_4 13.88
+edge 12_4 12_5 13.88
+edge 12_5 13_5 13.88
+edge 12_5 12_6 13.88
+edge 12_6 13_6 13.88
+edge 12_6 12_7 13.88
+edge 12_7 13_7 13.88
+edge 12_7 12_8 13.88
+edge 12_8 13_8 13.88
+edge 12_8 12_9 13.88
+edge 12_9 13_9 13.88
+edge 12_9 12_10 13.88
+edge 12_10 13_10 13.88
+edge 12_10 12_11 13.88
+edge 12_11 13_11 13.88
+edge 12_11 12_12 13.88
+edge 12_12 13_12 13.88
+edge 12_12 12_13 13.88
+edge 12_13 13_13 13.88
+edge 12_13 12_14 13.88
+edge 12_14 13_14 13.88
+edge 13_0 14_0 13.88
+edge 13_0 13_1 13.88
+edge 13_1 14_1 13.88
+edge 13_1 13_2 13.88
+edge 13_2 14_2 13.88
+edge 13_2 13_3 13.88
+edge 13_3 14_3 13.88
+edge 13_3 13_4 13.88
+edge 13_4 14_4 13.88
+edge 13_4 13_5 13.88
+edge 13_5 14_5 13.88
+edge 13_5 13_6 13.88
+edge 13_6 14_6 13.88
+edge 13_6 13_7 13.88
+edge 13_7 14_7 13.88
+edge 13_7 13_8 13.88
+edge 13_8 14_8 13.88
+edge 13_8 13_9 13.88
+edge 13_9 14_9 13.88
+edge 13_9 13_10 13.88
+edge 13_10 14_10 13.88
+edge 13_10 13_11 13.88
+edge 13_11 14_11 13.88
+edge 13_11 13_12 13.88
+edge 13_12 14_12 13.88
+edge 13_12 13_13 13.88
+edge 13_13 14_13 13.88
+edge 13_13 13_14 13.88
+edge 13_14 14_14 13.88
+edge 14_0 14_1 13.88
+edge 14_1 14_2 13.88
+edge 14_2 14_3 13.88
+edge 14_3 14_4 13.88
+edge 14_4 14_5 13.88
+edge 14_5 14_6 13.88
+edge 14_6 14_7 13.88
+edge 14_7 14_8 13.88
+edge 14_8 14_9 13.88
+edge 14_9 14_10 13.88
+edge 14_10 14_11 13.88
+edge 14_11 14_12 13.88
+edge 14_12 14_13 13.88
+edge 14_13 14_14 13.88
+
+vehicle 8_3 6_0
+vehicle 10_0 0_5
+vehicle 8_1 9_7
+vehicle 8_9 4_8
+vehicle 7_11 9_9
+vehicle 0_11 10_8
+vehicle 3_0 4_5
+vehicle 2_13 3_13
+vehicle 9_2 2_7
+vehicle 0_0 5_13
+vehicle 14_10 14_1
+vehicle 1_2 5_0
+vehicle 13_6 7_9
+vehicle 6_10 13_9
+vehicle 11_14 5_1
+vehicle 7_12 7_8
+vehicle 4_1 10_9
+vehicle 8_8 9_4
+vehicle 8_10 8_10
+vehicle 5_6 2_5
+vehicle 14_12 9_1
+vehicle 14_13 5_5
+vehicle 14_10 13_4
+vehicle 8_5 9_3
+vehicle 4_11 9_4
+vehicle 6_9 2_3
+vehicle 1_1 0_5
+vehicle 4_13 13_6
+vehicle 13_10 0_0
+vehicle 5_4 14_7
+vehicle 14_13 13_4
+vehicle 6_14 8_8
+vehicle 9_6 8_12
+vehicle 11_10 1_11
+vehicle 14_9 10_12
+vehicle 10_13 11_1
+vehicle 13_0 1_3
+vehicle 12_8 13_12
+vehicle 11_4 1_0
+vehicle 9_11 6_10
+vehicle 8_8 13_7
+vehicle 11_4 3_6
+vehicle 3_12 4_8
+vehicle 12_4 5_12
+vehicle 0_0 4_4
+vehicle 13_5 9_4
+vehicle 10_9 6_14
+vehicle 9_3 5_1
+vehicle 5_13 4_13
+vehicle 3_10 3_1
+vehicle 0_4 4_11
+vehicle 3_10 3_5
+vehicle 4_4 1_9
+vehicle 8_9 8_11
+vehicle 2_11 5_4
+vehicle 10_9 8_8
+vehicle 2_10 0_0
+vehicle 3_6 7_12
+vehicle 3_11 1_9
+vehicle 1_13 11_8
+vehicle 1_8 10_4
+vehicle 6_10 9_8
+vehicle 6_13 9_5
+vehicle 9_1 1_14
+vehicle 12_6 5_0
+vehicle 14_1 4_10
+vehicle 0_10 3_0
+vehicle 9_4 10_11
+vehicle 9_4 13_9
+vehicle 11_0 0_9
+vehicle 1_9 2_7
+vehicle 3_9 3_9
+vehicle 11_3 11_6
+vehicle 5_4 1_0
+vehicle 12_14 1_5
+vehicle 12_2 7_8
+vehicle 10_3 6_8
+vehicle 14_3 13_2
+vehicle 13_1 13_10
+vehicle 1_6 2_14
+vehicle 9_13 6_7
+vehicle 1_8 9_9
+vehicle 13_13 5_7
+vehicle 9_4 0_12
+vehicle 10_11 10_13
+vehicle 11_6 2_7
+vehicle 6_10 0_3
+vehicle 9_8 1_0
+vehicle 12_13 6_2
+vehicle 0_7 0_6
+vehicle 1_5 8_14
+vehicle 5_13 7_3
+vehicle 13_6 2_14
+vehicle 14_12 14_6
+vehicle 3_5 4_3
+vehicle 12_0 0_6
+vehicle 5_10 13_7
+vehicle 0_4 6_11
+vehicle 4_12 14_1
+vehicle 6_4 6_10
+vehicle 4_7 12_5
+vehicle 0_12 6_0
+vehicle 8_7 9_9
+vehicle 2_9 12_6
+vehicle 6_12 4_1
+vehicle 14_11 0_2
+vehicle 5_3 12_12
+vehicle 5_4 11_14
+vehicle 7_11 13_1
+vehicle 0_11 10_0
+vehicle 7_11 7_8
+vehicle 2_10 12_11
+vehicle 13_10 8_7
+vehicle 11_10 13_4
+vehicle 4_12 14_2
+vehicle 2_14 11_1
+vehicle 3_7 7_13
+vehicle 6_9 9_0
+vehicle 12_1 9_6
+vehicle 11_14 13_14
+vehicle 0_11 11_14
+vehicle 4_4 7_3
+vehicle 11_3 11_8
+vehicle 6_13 5_4
+vehicle 13_3 11_12
+vehicle 2_5 3_13
+vehicle 2_4 11_5
+vehicle 7_3 14_10
+vehicle 9_14 5_11
+vehicle 7_11 5_13
+vehicle 9_11 7_7
+vehicle 2_4 13_9
+vehicle 2_6 7_7
+vehicle 7_8 14_6
+vehicle 9_11 8_10
+vehicle 7_14 6_2
+vehicle 11_3 10_10
+vehicle 11_3 11_9
+vehicle 7_3 7_3
+vehicle 4_11 13_4
+vehicle 7_1 13_13
+vehicle 4_12 0_2
+vehicle 3_12 3_12
+vehicle 0_9 3_2
+vehicle 14_11 0_5
+vehicle 3_11 4_7
+vehicle 1_0 8_5
+vehicle 12_6 2_8
+vehicle 9_13 14_14
+vehicle 14_6 6_12
+vehicle 14_7 3_13
+vehicle 8_7 2_12
+vehicle 2_4 13_7
+vehicle 5_14 3_11
+vehicle 5_2 13_8
+vehicle 2_12 3_14
+vehicle 11_10 4_13
+vehicle 10_3 0_9
+vehicle 13_10 8_12
+vehicle 3_11 14_6
+vehicle 1_5 3_14
+vehicle 8_14 0_12
+vehicle 14_1 13_12
+vehicle 11_11 14_5
+vehicle 9_11 5_0
+vehicle 0_6 3_11
+vehicle 3_0 10_11
+vehicle 1_5 0_3
+vehicle 5_9 12_11
+vehicle 11_12 5_8
+vehicle 12_9 10_1
+vehicle 13_3 7_0
+vehicle 9_4 0_12
+vehicle 8_8 10_12
+vehicle 6_11 5_14
+vehicle 5_1 7_11
+vehicle 6_3 10_3
+vehicle 4_1 2_0
+vehicle 10_14 13_1
+vehicle 2_2 11_12
+vehicle 1_9 4_5
+vehicle 5_14 13_1
+vehicle 5_2 1_11
+vehicle 4_0 10_1
+vehicle 8_14 2_10
+vehicle 9_13 4_13
+vehicle 13_6 9_14
+vehicle 8_3 11_6
+vehicle 8_7 13_0
+vehicle 3_6 8_3
+vehicle 3_12 3_6
+vehicle 5_2 4_2
+vehicle 9_11 7_7
+vehicle 13_6 3_14
+vehicle 12_4 5_7
+vehicle 7_14 13_0
+vehicle 4_6 11_14
+vehicle 4_0 5_3
+vehicle 8_6 14_12
+vehicle 1_13 12_3
+vehicle 4_2 4_13
+vehicle 2_8 6_0
+vehicle 3_10 14_7
+vehicle 8_10 8_1
+vehicle 4_12 7_4
+vehicle 2_1 13_1
+vehicle 14_10 5_5
+vehicle 3_9 7_7
+vehicle 6_8 9_13
+vehicle 10_7 5_8
+vehicle 8_6 13_2
+vehicle 11_7 2_5
+vehicle 7_2 10_7
+vehicle 1_8 4_1
+vehicle 4_5 10_8
+vehicle 7_4 4_9
+vehicle 14_0 11_6
+vehicle 2_6 10_2
+vehicle 1_5 12_4
+vehicle 5_7 5_3
+vehicle 10_2 14_10
+vehicle 7_12 10_6
+vehicle 12_1 0_1
+vehicle 1_7 14_9
+vehicle 13_4 14_9
+vehicle 4_3 4_5
+vehicle 12_10 11_5
+vehicle 13_13 0_6
+vehicle 7_3 1_10
+vehicle 5_4 2_14
+vehicle 9_1 4_0
+vehicle 14_13 9_4
+vehicle 11_3 3_3
+vehicle 13_14 0_4
+vehicle 11_7 4_0
+vehicle 14_10 8_0
+vehicle 7_7 11_1
+vehicle 8_2 10_3
+vehicle 8_7 13_7
+vehicle 13_13 6_1
+vehicle 13_9 5_10
+vehicle 3_4 1_4
+vehicle 11_10 12_6
+vehicle 12_7 9_1
+vehicle 0_8 12_2
+vehicle 4_8 2_1
+vehicle 7_9 0_12
+vehicle 14_2 7_10
+vehicle 11_8 9_1
+vehicle 1_0 7_12
+vehicle 10_9 12_12
+vehicle 12_6 9_4
+vehicle 5_1 10_7
+vehicle 4_6 1_4
+vehicle 3_6 14_11
+vehicle 1_12 12_11
+vehicle 11_12 13_10
+vehicle 0_3 0_3
+vehicle 14_3 3_3
+vehicle 13_11 7_1
+vehicle 10_12 9_1
+vehicle 0_8 7_11
+vehicle 13_3 5_6
+vehicle 11_3 7_1
+vehicle 10_1 4_7
+vehicle 11_0 2_10
+vehicle 13_9 6_10
+vehicle 3_4 2_13
+vehicle 11_0 14_4
+vehicle 3_13 2_14
+vehicle 2_14 4_3
+vehicle 10_5 4_2
+vehicle 9_1 14_11
+vehicle 11_11 11_8
+vehicle 1_6 3_6
+vehicle 2_12 4_8
+vehicle 14_2 1_6
+vehicle 7_12 9_10
+vehicle 14_14 6_3
+vehicle 0_3 13_11
+vehicle 10_9 8_1
+vehicle 11_10 10_8
+vehicle 10_7 10_1
+vehicle 10_0 10_13
+vehicle 4_3 6_4
+vehicle 5_12 13_6
+vehicle 9_2 3_12
+vehicle 10_8 1_5
+vehicle 4_2 6_4
+vehicle 9_3 4_12
+vehicle 4_8 11_0
+vehicle 8_5 2_13
+vehicle 4_10 8_2
+vehicle 10_14 4_14
+vehicle 5_0 3_14
+vehicle 13_5 14_12
+vehicle 12_7 3_9
+vehicle 9_12 3_0
+vehicle 2_10 4_6
+vehicle 2_4 2_0

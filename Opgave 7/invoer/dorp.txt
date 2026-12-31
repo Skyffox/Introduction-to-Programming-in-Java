@@ -1,0 +1,195 @@
+# Ook dit bestand is, je raad het nooit, willekeurig gegenereerd!
+
+vertex a 112.20 140.16
+vertex b 102.45 106.09
+vertex c 118.57 529.74
+vertex d 729.20 261.09
+vertex e 231.99 366.67
+vertex f 190.17 232.55
+vertex g 619.25 227.86
+vertex h 549.92 151.80
+vertex i 713.80 684.28
+vertex j 338.24 333.54
+vertex k 505.55 738.09
+vertex l 483.90 279.07
+vertex m 65.23 283.37
+vertex n 157.52 665.62
+vertex o 55.90 96.63
+vertex p 255.02 547.78
+vertex q 373.84 353.52
+vertex r 270.61 153.43
+vertex s 341.06 438.94
+vertex t 337.49 183.06
+vertex u 69.88 141.38
+edge t q 20.59
+edge t j 1.19
+edge t r 2.67
+edge t f 18.33
+edge t l 30.74
+edge q t 34.60
+edge q j 15.56
+edge q e 24.08
+edge q s 17.66
+edge q l 15.46
+edge g d 30.76
+edge g h 26.26
+edge g l 26.80
+edge u a 4.37
+edge u m 19.60
+edge u b 23.80
+edge u o 3.99
+edge u f 13.67
+edge k l 9.67
+edge a u 11.20
+edge a m 29.68
+edge a b 26.99
+edge a o 16.17
+edge a r 7.93
+edge a f 11.41
+edge j t 16.27
+edge j q 34.07
+edge j e 25.41
+edge j s 24.83
+edge j l 18.68
+edge i l 18.41
+edge c p 24.97
+edge c n 19.97
+edge m u 21.50
+edge m a 32.58
+edge m f 26.75
+edge b u 12.83
+edge b a 0.62
+edge b o 13.70
+edge b r 28.42
+edge b f 33.99
+edge p c 13.79
+edge p s 7.20
+edge p n 34.56
+edge e q 34.28
+edge e j 29.88
+edge e s 25.15
+edge e f 5.07
+edge s q 29.28
+edge s j 27.82
+edge s p 3.06
+edge s e 20.51
+edge o u 1.21
+edge o a 28.89
+edge o b 9.44
+edge d g 31.47
+edge h g 31.11
+edge h l 22.10
+edge r t 22.56
+edge r a 27.02
+edge r b 15.92
+edge r f 19.59
+edge n c 19.73
+edge n p 34.42
+edge f t 12.29
+edge f u 30.44
+edge f a 3.85
+edge f m 6.33
+edge f b 24.74
+edge f e 13.14
+edge f r 15.57
+edge l t 1.35
+edge l q 17.81
+edge l g 14.19
+edge l j 33.07
+edge l h 32.04
+vehicle n j
+vehicle f c
+vehicle m k
+vehicle p c
+vehicle k g
+vehicle l g
+vehicle d j
+vehicle e e
+vehicle l n
+vehicle t l
+vehicle e p
+vehicle d e
+vehicle b k
+vehicle t j
+vehicle a q
+vehicle k n
+vehicle m c
+vehicle k m
+vehicle k h
+vehicle i r
+vehicle u u
+vehicle c j
+vehicle f u
+vehicle c a
+vehicle e f
+vehicle t b
+vehicle k s
+vehicle l q
+vehicle d l
+vehicle t k
+vehicle m o
+vehicle s m
+vehicle j l
+vehicle b o
+vehicle d d
+vehicle j q
+vehicle j m
+vehicle c b
+vehicle t g
+vehicle e k
+vehicle h l
+vehicle q o
+vehicle n f
+vehicle c g
+vehicle b r
+vehicle h f
+vehicle d o
+vehicle o d
+vehicle p b
+vehicle e f
+vehicle q r
+vehicle h n
+vehicle j d
+vehicle u o
+vehicle g a
+vehicle s l
+vehicle i r
+vehicle d h
+vehicle n c
+vehicle r t
+vehicle t q
+vehicle f b
+vehicle q b
+vehicle j p
+vehicle b o
+vehicle k m
+vehicle m e
+vehicle s d
+vehicle r f
+vehicle f h
+vehicle s j
+vehicle s a
+vehicle m k
+vehicle n c
+vehicle h g
+vehicle l h
+vehicle g e
+vehicle e c
+vehicle i u
+vehicle s m
+vehicle a k
+vehicle d a
+vehicle o r
+vehicle q d
+vehicle p b
+vehicle p d
+vehicle e u
+vehicle h b
+vehicle l c
+vehicle s u
+vehicle k p
+vehicle d i
+vehicle p l
+vehicle n p
+vehicle r s
+vehicle s p

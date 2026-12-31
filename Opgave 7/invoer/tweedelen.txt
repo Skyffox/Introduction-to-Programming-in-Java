@@ -1,0 +1,115 @@
+# Deze vond ik gewoon leuk om er in te stoppen.
+
+vertex a11 50.0 325.0
+vertex a12 50.0 400.0
+vertex a13 50.0 475.0
+vertex a21 100.0 350.0
+vertex a22 100.0 400.0
+vertex a23 100.0 450.0
+vertex a31 150.0 375.0
+vertex a32 150.0 400.0
+vertex a33 150.0 425.0
+
+vertex at 200.0 400.0
+
+vertex b11 650.0 375.0
+vertex b12 650.0 400.0
+vertex b13 650.0 425.0
+vertex b21 700.0 350.0
+vertex b22 700.0 400.0
+vertex b23 700.0 450.0
+vertex b31 750.0 325.0
+vertex b32 750.0 400.0
+vertex b33 750.0 475.0
+
+vertex bt 600.0 400.0
+
+edge bt at 30.0
+
+edge a31 at 15.0
+edge a32 at 15.0
+edge a33 at 15.0
+edge b11 bt 15.0
+edge b12 bt 15.0
+edge b13 bt 15.0
+
+edge a11 a21 15.0
+edge a11 a12 15.0
+edge a21 a31 15.0
+edge a21 a22 15.0
+edge a31 a32 15.0
+
+edge a12 a22 15.0
+edge a12 a13 15.0
+edge a22 a32 15.0
+edge a22 a23 15.0
+edge a32 a33 15.0
+
+edge a13 a23 15.0
+edge a23 a33 15.0
+
+edge b11 b21 15.0
+edge b11 b12 15.0
+edge b21 b31 15.0
+edge b21 b22 15.0
+edge b31 b32 15.0
+
+edge b12 b22 15.0
+edge b12 b13 15.0
+edge b22 b32 15.0
+edge b22 b23 15.0
+edge b32 b33 15.0
+
+edge b13 b23 15.0
+edge b23 b33 15.0
+
+vehicle a31 b23
+vehicle b21 a31
+vehicle a22 b32
+vehicle a23 a31
+vehicle a23 a13
+vehicle b11 b31
+vehicle a32 a11
+vehicle b21 a23
+vehicle a33 b32
+vehicle b12 b22
+vehicle a13 b11
+vehicle b11 b33
+vehicle b11 b12
+vehicle b21 a11
+vehicle a22 b13
+vehicle a31 a21
+vehicle a21 b32
+vehicle a13 b21
+vehicle a12 b21
+vehicle b12 b22
+vehicle a11 b22
+vehicle b32 a22
+vehicle a31 a31
+vehicle a31 a31
+vehicle a12 a31
+vehicle a22 b21
+vehicle b12 b31
+vehicle a32 a32
+vehicle b12 b11
+vehicle b33 a11
+vehicle b21 a32
+vehicle b12 b11
+vehicle a13 b12
+vehicle a31 a11
+vehicle a32 b32
+vehicle a13 a31
+vehicle b21 b22
+vehicle b13 a31
+vehicle b22 b32
+vehicle b31 a22
+vehicle b33 b13
+vehicle b11 a21
+vehicle b12 b21
+vehicle a31 b23
+vehicle b22 a23
+vehicle a23 b32
+vehicle a12 a23
+vehicle a12 a33
+vehicle a13 a32
+vehicle b31 a21

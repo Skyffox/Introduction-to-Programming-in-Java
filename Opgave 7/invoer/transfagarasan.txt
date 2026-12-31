@@ -1,0 +1,34 @@
+# Op de echte Transfagarasan mag je geen 324 kilometer per uur. Gelukkig.
+
+vertex a 50.0 50.0
+vertex b 750.0 100.0
+vertex c 50.0 150.0
+vertex d 750.0 200.0
+vertex e 50.0 250.0
+vertex f 750.0 300.0
+vertex g 50.0 350.0
+vertex h 750.0 400.0
+vertex i 50.0 450.0
+vertex j 750.0 500.0
+vertex k 50.0 550.0
+vertex l 750.0 600.0
+vertex m 50.0 650.0
+vertex n 750.0 700.0
+vertex o 50.0 750.0
+
+edge a b 90.0
+edge b c 90.0
+edge c d 90.0
+edge d e 90.0
+edge e f 90.0
+edge f g 90.0
+edge g h 90.0
+edge h i 90.0
+edge i j 90.0
+edge j k 90.0
+edge k l 90.0
+edge l m 90.0
+edge m n 90.0
+edge n o 90.0
+
+vehicle a o

@@ -1,0 +1,192 @@
+# Dit is niet echt een kaart van Abcoude, die staat in gehucht.txt
+# Merk op dat er veel dubbele edges in dit bestand staan. Het is ook willekeurig
+# gegenereerd door een computer programma. Negeert jouw programma de overbodige
+# kanten?
+
+vertex a 541.22 354.77
+vertex b 554.45 242.70
+vertex c 694.22 482.52
+vertex d 253.11 427.37
+vertex e 468.37 494.12
+vertex f 194.70 503.54
+vertex g 580.94 418.50
+vertex h 649.81 409.38
+vertex i 204.95 68.67
+vertex j 473.74 605.58
+vertex k 542.03 234.02
+vertex l 215.46 134.68
+vertex m 732.33 336.28
+vertex n 351.71 98.50
+vertex o 249.77 175.96
+vertex p 513.83 198.09
+vertex q 415.63 140.41
+vertex r 156.63 302.53
+vertex s 110.23 380.99
+vertex t 609.13 174.84
+edge h m 6.39
+edge h g 24.20
+edge h a 22.94
+edge h c 14.27
+edge o r 34.65
+edge o l 28.55
+edge o n 17.76
+edge o q 21.80
+edge o i 26.94
+edge m h 10.44
+edge m g 21.69
+edge m c 10.42
+edge b g 12.68
+edge b k 0.90
+edge b t 23.92
+edge b q 0.31
+edge b p 20.82
+edge b a 13.96
+edge g h 25.88
+edge g m 19.00
+edge g b 23.33
+edge g e 23.14
+edge g a 10.50
+edge g c 1.99
+edge r o 4.73
+edge r l 25.12
+edge r s 9.95
+edge r d 13.06
+edge l o 10.41
+edge l r 3.57
+edge l n 2.54
+edge l i 14.22
+edge n o 23.57
+edge n l 15.29
+edge n q 21.37
+edge n i 33.68
+edge k b 27.41
+edge k t 3.13
+edge k q 15.76
+edge k p 13.04
+edge k a 13.97
+edge f s 26.32
+edge f d 18.11
+edge t b 9.24
+edge t k 34.39
+edge t p 23.84
+edge j e 7.92
+edge s r 12.32
+edge s f 0.54
+edge s d 19.93
+edge q o 20.21
+edge q b 11.68
+edge q n 7.77
+edge q k 10.33
+edge q p 24.43
+edge e g 13.20
+edge e j 22.04
+edge e a 1.30
+edge p b 18.11
+edge p k 26.27
+edge p t 7.66
+edge p q 1.60
+edge p a 5.06
+edge a h 3.64
+edge a b 28.75
+edge a g 27.35
+edge a k 1.12
+edge a e 22.71
+edge a p 10.20
+edge d r 12.44
+edge d f 0.18
+edge d s 3.18
+edge c h 9.72
+edge c m 19.35
+edge c g 2.81
+edge i o 14.85
+edge i l 3.56
+edge i n 10.67
+vehicle s o
+vehicle r r
+vehicle s g
+vehicle m i
+vehicle q o
+vehicle h i
+vehicle a r
+vehicle c r
+vehicle f n
+vehicle n a
+vehicle i n
+vehicle j s
+vehicle l l
+vehicle l d
+vehicle e n
+vehicle e p
+vehicle t q
+vehicle n m
+vehicle i o
+vehicle g t
+vehicle p g
+vehicle s s
+vehicle p l
+vehicle q g
+vehicle e m
+vehicle r m
+vehicle t q
+vehicle t t
+vehicle q s
+vehicle m a
+vehicle s o
+vehicle n l
+vehicle i t
+vehicle k m
+vehicle d i
+vehicle j p
+vehicle j e
+vehicle o j
+vehicle q t
+vehicle a s
+vehicle j d
+vehicle r a
+vehicle c l
+vehicle d i
+vehicle i h
+vehicle e m
+vehicle a s
+vehicle h s
+vehicle c o
+vehicle e o
+vehicle r d
+vehicle c m
+vehicle s a
+vehicle k a
+vehicle o i
+vehicle m f
+vehicle f s
+vehicle m a
+vehicle h e
+vehicle k b
+vehicle h r
+vehicle q i
+vehicle l c
+vehicle h f
+vehicle t c
+vehicle j p
+vehicle q q
+vehicle p e
+vehicle q e
+vehicle b r
+vehicle d h
+vehicle t o
+vehicle o e
+vehicle b t
+vehicle d r
+vehicle p t
+vehicle f j
+vehicle i h
+vehicle h a
+vehicle o f
+vehicle o t
+vehicle c c
+vehicle o g
+vehicle c o
+vehicle d t
+vehicle b j
+vehicle n j
+vehicle c d
+vehicle m n

@@ -1,0 +1,823 @@
+# Dit is de volledig verbonden graaf met 20 vertices, K20. Weinig praktisch nut
+# maar ziet er wel erg leuk uit.
+
+vertex a 600.00 400.00
+vertex b 590.21 461.80
+vertex c 561.80 517.56
+vertex d 517.56 561.80
+vertex e 461.80 590.21
+vertex f 400.00 600.00
+vertex g 338.20 590.21
+vertex h 282.44 561.80
+vertex i 238.20 517.56
+vertex j 209.79 461.80
+vertex k 200.00 400.00
+vertex l 209.79 338.20
+vertex m 238.20 282.44
+vertex n 282.44 238.20
+vertex o 338.20 209.79
+vertex p 400.00 200.00
+vertex q 461.80 209.79
+vertex r 517.56 238.20
+vertex s 561.80 282.44
+vertex t 590.21 338.20
+edge a a 20.00
+edge a b 20.00
+edge a c 20.00
+edge a d 20.00
+edge a e 20.00
+edge a f 20.00
+edge a g 20.00
+edge a h 20.00
+edge a i 20.00
+edge a j 20.00
+edge a k 20.00
+edge a l 20.00
+edge a m 20.00
+edge a n 20.00
+edge a o 20.00
+edge a p 20.00
+edge a q 20.00
+edge a r 20.00
+edge a s 20.00
+edge a t 20.00
+edge b a 20.00
+edge b b 20.00
+edge b c 20.00
+edge b d 20.00
+edge b e 20.00
+edge b f 20.00
+edge b g 20.00
+edge b h 20.00
+edge b i 20.00
+edge b j 20.00
+edge b k 20.00
+edge b l 20.00
+edge b m 20.00
+edge b n 20.00
+edge b o 20.00
+edge b p 20.00
+edge b q 20.00
+edge b r 20.00
+edge b s 20.00
+edge b t 20.00
+edge c a 20.00
+edge c b 20.00
+edge c c 20.00
+edge c d 20.00
+edge c e 20.00
+edge c f 20.00
+edge c g 20.00
+edge c h 20.00
+edge c i 20.00
+edge c j 20.00
+edge c k 20.00
+edge c l 20.00
+edge c m 20.00
+edge c n 20.00
+edge c o 20.00
+edge c p 20.00
+edge c q 20.00
+edge c r 20.00
+edge c s 20.00
+edge c t 20.00
+edge d a 20.00
+edge d b 20.00
+edge d c 20.00
+edge d d 20.00
+edge d e 20.00
+edge d f 20.00
+edge d g 20.00
+edge d h 20.00
+edge d i 20.00
+edge d j 20.00
+edge d k 20.00
+edge d l 20.00
+edge d m 20.00
+edge d n 20.00
+edge d o 20.00
+edge d p 20.00
+edge d q 20.00
+edge d r 20.00
+edge d s 20.00
+edge d t 20.00
+edge e a 20.00
+edge e b 20.00
+edge e c 20.00
+edge e d 20.00
+edge e e 20.00
+edge e f 20.00
+edge e g 20.00
+edge e h 20.00
+edge e i 20.00
+edge e j 20.00
+edge e k 20.00
+edge e l 20.00
+edge e m 20.00
+edge e n 20.00
+edge e o 20.00
+edge e p 20.00
+edge e q 20.00
+edge e r 20.00
+edge e s 20.00
+edge e t 20.00
+edge f a 20.00
+edge f b 20.00
+edge f c 20.00
+edge f d 20.00
+edge f e 20.00
+edge f f 20.00
+edge f g 20.00
+edge f h 20.00
+edge f i 20.00
+edge f j 20.00
+edge f k 20.00
+edge f l 20.00
+edge f m 20.00
+edge f n 20.00
+edge f o 20.00
+edge f p 20.00
+edge f q 20.00
+edge f r 20.00
+edge f s 20.00
+edge f t 20.00
+edge g a 20.00
+edge g b 20.00
+edge g c 20.00
+edge g d 20.00
+edge g e 20.00
+edge g f 20.00
+edge g g 20.00
+edge g h 20.00
+edge g i 20.00
+edge g j 20.00
+edge g k 20.00
+edge g l 20.00
+edge g m 20.00
+edge g n 20.00
+edge g o 20.00
+edge g p 20.00
+edge g q 20.00
+edge g r 20.00
+edge g s 20.00
+edge g t 20.00
+edge h a 20.00
+edge h b 20.00
+edge h c 20.00
+edge h d 20.00
+edge h e 20.00
+edge h f 20.00
+edge h g 20.00
+edge h h 20.00
+edge h i 20.00
+edge h j 20.00
+edge h k 20.00
+edge h l 20.00
+edge h m 20.00
+edge h n 20.00
+edge h o 20.00
+edge h p 20.00
+edge h q 20.00
+edge h r 20.00
+edge h s 20.00
+edge h t 20.00
+edge i a 20.00
+edge i b 20.00
+edge i c 20.00
+edge i d 20.00
+edge i e 20.00
+edge i f 20.00
+edge i g 20.00
+edge i h 20.00
+edge i i 20.00
+edge i j 20.00
+edge i k 20.00
+edge i l 20.00
+edge i m 20.00
+edge i n 20.00
+edge i o 20.00
+edge i p 20.00
+edge i q 20.00
+edge i r 20.00
+edge i s 20.00
+edge i t 20.00
+edge j a 20.00
+edge j b 20.00
+edge j c 20.00
+edge j d 20.00
+edge j e 20.00
+edge j f 20.00
+edge j g 20.00
+edge j h 20.00
+edge j i 20.00
+edge j j 20.00
+edge j k 20.00
+edge j l 20.00
+edge j m 20.00
+edge j n 20.00
+edge j o 20.00
+edge j p 20.00
+edge j q 20.00
+edge j r 20.00
+edge j s 20.00
+edge j t 20.00
+edge k a 20.00
+edge k b 20.00
+edge k c 20.00
+edge k d 20.00
+edge k e 20.00
+edge k f 20.00
+edge k g 20.00
+edge k h 20.00
+edge k i 20.00
+edge k j 20.00
+edge k k 20.00
+edge k l 20.00
+edge k m 20.00
+edge k n 20.00
+edge k o 20.00
+edge k p 20.00
+edge k q 20.00
+edge k r 20.00
+edge k s 20.00
+edge k t 20.00
+edge l a 20.00
+edge l b 20.00
+edge l c 20.00
+edge l d 20.00
+edge l e 20.00
+edge l f 20.00
+edge l g 20.00
+edge l h 20.00
+edge l i 20.00
+edge l j 20.00
+edge l k 20.00
+edge l l 20.00
+edge l m 20.00
+edge l n 20.00
+edge l o 20.00
+edge l p 20.00
+edge l q 20.00
+edge l r 20.00
+edge l s 20.00
+edge l t 20.00
+edge m a 20.00
+edge m b 20.00
+edge m c 20.00
+edge m d 20.00
+edge m e 20.00
+edge m f 20.00
+edge m g 20.00
+edge m h 20.00
+edge m i 20.00
+edge m j 20.00
+edge m k 20.00
+edge m l 20.00
+edge m m 20.00
+edge m n 20.00
+edge m o 20.00
+edge m p 20.00
+edge m q 20.00
+edge m r 20.00
+edge m s 20.00
+edge m t 20.00
+edge n a 20.00
+edge n b 20.00
+edge n c 20.00
+edge n d 20.00
+edge n e 20.00
+edge n f 20.00
+edge n g 20.00
+edge n h 20.00
+edge n i 20.00
+edge n j 20.00
+edge n k 20.00
+edge n l 20.00
+edge n m 20.00
+edge n n 20.00
+edge n o 20.00
+edge n p 20.00
+edge n q 20.00
+edge n r 20.00
+edge n s 20.00
+edge n t 20.00
+edge o a 20.00
+edge o b 20.00
+edge o c 20.00
+edge o d 20.00
+edge o e 20.00
+edge o f 20.00
+edge o g 20.00
+edge o h 20.00
+edge o i 20.00
+edge o j 20.00
+edge o k 20.00
+edge o l 20.00
+edge o m 20.00
+edge o n 20.00
+edge o o 20.00
+edge o p 20.00
+edge o q 20.00
+edge o r 20.00
+edge o s 20.00
+edge o t 20.00
+edge p a 20.00
+edge p b 20.00
+edge p c 20.00
+edge p d 20.00
+edge p e 20.00
+edge p f 20.00
+edge p g 20.00
+edge p h 20.00
+edge p i 20.00
+edge p j 20.00
+edge p k 20.00
+edge p l 20.00
+edge p m 20.00
+edge p n 20.00
+edge p o 20.00
+edge p p 20.00
+edge p q 20.00
+edge p r 20.00
+edge p s 20.00
+edge p t 20.00
+edge q a 20.00
+edge q b 20.00
+edge q c 20.00
+edge q d 20.00
+edge q e 20.00
+edge q f 20.00
+edge q g 20.00
+edge q h 20.00
+edge q i 20.00
+edge q j 20.00
+edge q k 20.00
+edge q l 20.00
+edge q m 20.00
+edge q n 20.00
+edge q o 20.00
+edge q p 20.00
+edge q q 20.00
+edge q r 20.00
+edge q s 20.00
+edge q t 20.00
+edge r a 20.00
+edge r b 20.00
+edge r c 20.00
+edge r d 20.00
+edge r e 20.00
+edge r f 20.00
+edge r g 20.00
+edge r h 20.00
+edge r i 20.00
+edge r j 20.00
+edge r k 20.00
+edge r l 20.00
+edge r m 20.00
+edge r n 20.00
+edge r o 20.00
+edge r p 20.00
+edge r q 20.00
+edge r r 20.00
+edge r s 20.00
+edge r t 20.00
+edge s a 20.00
+edge s b 20.00
+edge s c 20.00
+edge s d 20.00
+edge s e 20.00
+edge s f 20.00
+edge s g 20.00
+edge s h 20.00
+edge s i 20.00
+edge s j 20.00
+edge s k 20.00
+edge s l 20.00
+edge s m 20.00
+edge s n 20.00
+edge s o 20.00
+edge s p 20.00
+edge s q 20.00
+edge s r 20.00
+edge s s 20.00
+edge s t 20.00
+edge t a 20.00
+edge t b 20.00
+edge t c 20.00
+edge t d 20.00
+edge t e 20.00
+edge t f 20.00
+edge t g 20.00
+edge t h 20.00
+edge t i 20.00
+edge t j 20.00
+edge t k 20.00
+edge t l 20.00
+edge t m 20.00
+edge t n 20.00
+edge t o 20.00
+edge t p 20.00
+edge t q 20.00
+edge t r 20.00
+edge t s 20.00
+edge t t 20.00
+vehicle a a
+vehicle a b
+vehicle a c
+vehicle a d
+vehicle a e
+vehicle a f
+vehicle a g
+vehicle a h
+vehicle a i
+vehicle a j
+vehicle a k
+vehicle a l
+vehicle a m
+vehicle a n
+vehicle a o
+vehicle a p
+vehicle a q
+vehicle a r
+vehicle a s
+vehicle a t
+vehicle b a
+vehicle b b
+vehicle b c
+vehicle b d
+vehicle b e
+vehicle b f
+vehicle b g
+vehicle b h
+vehicle b i
+vehicle b j
+vehicle b k
+vehicle b l
+vehicle b m
+vehicle b n
+vehicle b o
+vehicle b p
+vehicle b q
+vehicle b r
+vehicle b s
+vehicle b t
+vehicle c a
+vehicle c b
+vehicle c c
+vehicle c d
+vehicle c e
+vehicle c f
+vehicle c g
+vehicle c h
+vehicle c i
+vehicle c j
+vehicle c k
+vehicle c l
+vehicle c m
+vehicle c n
+vehicle c o
+vehicle c p
+vehicle c q
+vehicle c r
+vehicle c s
+vehicle c t
+vehicle d a
+vehicle d b
+vehicle d c
+vehicle d d
+vehicle d e
+vehicle d f
+vehicle d g
+vehicle d h
+vehicle d i
+vehicle d j
+vehicle d k
+vehicle d l
+vehicle d m
+vehicle d n
+vehicle d o
+vehicle d p
+vehicle d q
+vehicle d r
+vehicle d s
+vehicle d t
+vehicle e a
+vehicle e b
+vehicle e c
+vehicle e d
+vehicle e e
+vehicle e f
+vehicle e g
+vehicle e h
+vehicle e i
+vehicle e j
+vehicle e k
+vehicle e l
+vehicle e m
+vehicle e n
+vehicle e o
+vehicle e p
+vehicle e q
+vehicle e r
+vehicle e s
+vehicle e t
+vehicle f a
+vehicle f b
+vehicle f c
+vehicle f d
+vehicle f e
+vehicle f f
+vehicle f g
+vehicle f h
+vehicle f i
+vehicle f j
+vehicle f k
+vehicle f l
+vehicle f m
+vehicle f n
+vehicle f o
+vehicle f p
+vehicle f q
+vehicle f r
+vehicle f s
+vehicle f t
+vehicle g a
+vehicle g b
+vehicle g c
+vehicle g d
+vehicle g e
+vehicle g f
+vehicle g g
+vehicle g h
+vehicle g i
+vehicle g j
+vehicle g k
+vehicle g l
+vehicle g m
+vehicle g n
+vehicle g o
+vehicle g p
+vehicle g q
+vehicle g r
+vehicle g s
+vehicle g t
+vehicle h a
+vehicle h b
+vehicle h c
+vehicle h d
+vehicle h e
+vehicle h f
+vehicle h g
+vehicle h h
+vehicle h i
+vehicle h j
+vehicle h k
+vehicle h l
+vehicle h m
+vehicle h n
+vehicle h o
+vehicle h p
+vehicle h q
+vehicle h r
+vehicle h s
+vehicle h t
+vehicle i a
+vehicle i b
+vehicle i c
+vehicle i d
+vehicle i e
+vehicle i f
+vehicle i g
+vehicle i h
+vehicle i i
+vehicle i j
+vehicle i k
+vehicle i l
+vehicle i m
+vehicle i n
+vehicle i o
+vehicle i p
+vehicle i q
+vehicle i r
+vehicle i s
+vehicle i t
+vehicle j a
+vehicle j b
+vehicle j c
+vehicle j d
+vehicle j e
+vehicle j f
+vehicle j g
+vehicle j h
+vehicle j i
+vehicle j j
+vehicle j k
+vehicle j l
+vehicle j m
+vehicle j n
+vehicle j o
+vehicle j p
+vehicle j q
+vehicle j r
+vehicle j s
+vehicle j t
+vehicle k a
+vehicle k b
+vehicle k c
+vehicle k d
+vehicle k e
+vehicle k f
+vehicle k g
+vehicle k h
+vehicle k i
+vehicle k j
+vehicle k k
+vehicle k l
+vehicle k m
+vehicle k n
+vehicle k o
+vehicle k p
+vehicle k q
+vehicle k r
+vehicle k s
+vehicle k t
+vehicle l a
+vehicle l b
+vehicle l c
+vehicle l d
+vehicle l e
+vehicle l f
+vehicle l g
+vehicle l h
+vehicle l i
+vehicle l j
+vehicle l k
+vehicle l l
+vehicle l m
+vehicle l n
+vehicle l o
+vehicle l p
+vehicle l q
+vehicle l r
+vehicle l s
+vehicle l t
+vehicle m a
+vehicle m b
+vehicle m c
+vehicle m d
+vehicle m e
+vehicle m f
+vehicle m g
+vehicle m h
+vehicle m i
+vehicle m j
+vehicle m k
+vehicle m l
+vehicle m m
+vehicle m n
+vehicle m o
+vehicle m p
+vehicle m q
+vehicle m r
+vehicle m s
+vehicle m t
+vehicle n a
+vehicle n b
+vehicle n c
+vehicle n d
+vehicle n e
+vehicle n f
+vehicle n g
+vehicle n h
+vehicle n i
+vehicle n j
+vehicle n k
+vehicle n l
+vehicle n m
+vehicle n n
+vehicle n o
+vehicle n p
+vehicle n q
+vehicle n r
+vehicle n s
+vehicle n t
+vehicle o a
+vehicle o b
+vehicle o c
+vehicle o d
+vehicle o e
+vehicle o f
+vehicle o g
+vehicle o h
+vehicle o i
+vehicle o j
+vehicle o k
+vehicle o l
+vehicle o m
+vehicle o n
+vehicle o o
+vehicle o p
+vehicle o q
+vehicle o r
+vehicle o s
+vehicle o t
+vehicle p a
+vehicle p b
+vehicle p c
+vehicle p d
+vehicle p e
+vehicle p f
+vehicle p g
+vehicle p h
+vehicle p i
+vehicle p j
+vehicle p k
+vehicle p l
+vehicle p m
+vehicle p n
+vehicle p o
+vehicle p p
+vehicle p q
+vehicle p r
+vehicle p s
+vehicle p t
+vehicle q a
+vehicle q b
+vehicle q c
+vehicle q d
+vehicle q e
+vehicle q f
+vehicle q g
+vehicle q h
+vehicle q i
+vehicle q j
+vehicle q k
+vehicle q l
+vehicle q m
+vehicle q n
+vehicle q o
+vehicle q p
+vehicle q q
+vehicle q r
+vehicle q s
+vehicle q t
+vehicle r a
+vehicle r b
+vehicle r c
+vehicle r d
+vehicle r e
+vehicle r f
+vehicle r g
+vehicle r h
+vehicle r i
+vehicle r j
+vehicle r k
+vehicle r l
+vehicle r m
+vehicle r n
+vehicle r o
+vehicle r p
+vehicle r q
+vehicle r r
+vehicle r s
+vehicle r t
+vehicle s a
+vehicle s b
+vehicle s c
+vehicle s d
+vehicle s e
+vehicle s f
+vehicle s g
+vehicle s h
+vehicle s i
+vehicle s j
+vehicle s k
+vehicle s l
+vehicle s m
+vehicle s n
+vehicle s o
+vehicle s p
+vehicle s q
+vehicle s r
+vehicle s s
+vehicle s t
+vehicle t a
+vehicle t b
+vehicle t c
+vehicle t d
+vehicle t e
+vehicle t f
+vehicle t g
+vehicle t h
+vehicle t i
+vehicle t j
+vehicle t k
+vehicle t l
+vehicle t m
+vehicle t n
+vehicle t o
+vehicle t p
+vehicle t q
+vehicle t r
+vehicle t s
+vehicle t t

@@ -1,0 +1,101 @@
+# Ook willekeurig! Je weet wat ze zeggen: work smarter, not harder.
+
+vertex a 118.13 239.26
+vertex b 390.46 263.25
+vertex c 428.88 631.88
+vertex d 59.56 380.85
+vertex e 553.57 548.46
+vertex f 456.36 365.55
+vertex g 579.58 470.88
+vertex h 441.00 587.94
+vertex i 681.58 461.77
+vertex j 105.25 83.80
+vertex k 227.68 142.35
+vertex l 472.62 306.58
+vertex m 329.39 130.26
+vertex n 100.64 710.15
+edge b f 14.57
+edge b m 25.20
+edge b l 27.08
+edge i e 21.94
+edge i g 23.64
+edge a k 3.81
+edge a d 4.13
+edge a j 11.54
+edge h c 15.90
+edge h e 13.81
+edge f b 16.39
+edge f l 23.52
+edge f g 22.92
+edge m b 11.49
+edge m k 4.55
+edge n g 14.86
+edge k a 1.54
+edge k m 26.88
+edge k j 8.94
+edge d a 32.31
+edge j a 26.87
+edge j k 29.89
+edge c h 30.43
+edge c e 26.06
+edge l b 9.25
+edge l f 33.81
+edge e i 8.97
+edge e h 7.09
+edge e c 13.23
+edge e g 10.90
+edge g i 18.56
+edge g f 14.23
+edge g e 25.83
+vehicle i j
+vehicle k k
+vehicle b a
+vehicle f i
+vehicle c h
+vehicle k h
+vehicle h d
+vehicle l a
+vehicle l k
+vehicle k e
+vehicle n g
+vehicle d d
+vehicle f f
+vehicle n c
+vehicle b d
+vehicle m a
+vehicle n h
+vehicle i n
+vehicle g j
+vehicle i b
+vehicle h f
+vehicle m h
+vehicle e n
+vehicle i e
+vehicle a g
+vehicle m b
+vehicle a b
+vehicle h d
+vehicle h i
+vehicle e n
+vehicle j l
+vehicle l l
+vehicle b d
+vehicle b j
+vehicle m a
+vehicle e b
+vehicle a g
+vehicle j a
+vehicle c k
+vehicle n a
+vehicle f l
+vehicle n n
+vehicle f h
+vehicle i c
+vehicle b c
+vehicle k d
+vehicle j c
+vehicle n h
+vehicle b a
+vehicle g h
+vehicle l g
+vehicle i f

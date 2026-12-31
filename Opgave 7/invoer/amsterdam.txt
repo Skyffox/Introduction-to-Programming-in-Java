@@ -1,0 +1,268 @@
+# Dit is een simulatie van de ringweg A10 rond Amsterdam. De schaal klopt
+# helaas niet helemaal maar het zit wel ongeveer in de buurt.
+
+vertex nieuwemeer 150.00 681.34
+vertex zeeburg 715.67 478.36
+vertex amsterdam_osdorp 155.97 538.06
+vertex coenplein 306.72 70.15
+vertex amstel 461.94 750.00
+vertex watergraafsmeer 678.36 584.33
+vertex noord 576.87 184.33
+vertex westerpark 163.43 348.51
+vertex durgerdam 694.78 308.96
+vertex amsterdam_tuindorp_oostzaan 332.84 61.94
+vertex amsterdam_sloterdijk 163.43 298.51
+vertex amsterdam_bos_en_lommer 161.94 396.27
+vertex amsterdam_oud_zuid 232.09 676.87
+vertex amsterdam_overamstel 539.55 714.18
+vertex amsterdam_centrum 588.81 685.82
+vertex kadoelen 453.73 101.49
+vertex amsterdam_hemhavens 209.70 199.25
+vertex amsterdam_slotervaart 150.00 624.63
+vertex amsterdam_watergraafsmeer 632.09 663.43
+vertex amsterdam_geuzenveld 152.99 436.57
+vertex amsterdam_buitenveldert 364.93 688.81
+
+edge nieuwemeer amsterdam_oud_zuid 27.78
+edge nieuwemeer amsterdam_slotervaart 27.78
+edge zeeburg durgerdam 27.78
+edge zeeburg watergraafsmeer 27.78
+edge amsterdam_osdorp amsterdam_slotervaart 27.78
+edge amsterdam_osdorp amsterdam_geuzenveld 27.78
+edge coenplein amsterdam_hemhavens 27.78
+edge coenplein amsterdam_tuindorp_oostzaan 27.78
+edge amstel amsterdam_overamstel 27.78
+edge amstel amsterdam_buitenveldert 27.78
+edge watergraafsmeer zeeburg 27.78
+edge watergraafsmeer amsterdam_watergraafsmeer 27.78
+edge noord kadoelen 27.78
+edge noord durgerdam 27.78
+edge westerpark amsterdam_bos_en_lommer 22.22
+edge westerpark amsterdam_sloterdijk 22.22
+edge durgerdam noord 27.78
+edge durgerdam zeeburg 27.78
+edge amsterdam_tuindorp_oostzaan coenplein 27.78
+edge amsterdam_tuindorp_oostzaan kadoelen 27.78
+edge amsterdam_sloterdijk westerpark 22.22
+edge amsterdam_sloterdijk amsterdam_hemhavens 22.22
+edge amsterdam_bos_en_lommer amsterdam_geuzenveld 22.22
+edge amsterdam_bos_en_lommer westerpark 22.22
+edge amsterdam_oud_zuid amsterdam_buitenveldert 27.78
+edge amsterdam_oud_zuid nieuwemeer 27.78
+edge amsterdam_overamstel amsterdam_centrum 27.78
+edge amsterdam_overamstel amstel 27.78
+edge amsterdam_centrum amsterdam_watergraafsmeer 27.78
+edge amsterdam_centrum amsterdam_overamstel 27.78
+edge kadoelen amsterdam_tuindorp_oostzaan 27.78
+edge kadoelen noord 27.78
+edge amsterdam_hemhavens amsterdam_sloterdijk 27.78
+edge amsterdam_hemhavens coenplein 27.78
+edge amsterdam_slotervaart nieuwemeer 22.22
+edge amsterdam_slotervaart amsterdam_osdorp 22.22
+edge amsterdam_watergraafsmeer watergraafsmeer 27.78
+edge amsterdam_watergraafsmeer amsterdam_centrum 27.78
+edge amsterdam_geuzenveld amsterdam_osdorp 22.22
+edge amsterdam_geuzenveld amsterdam_bos_en_lommer 22.22
+edge amsterdam_buitenveldert amstel 27.78
+edge amsterdam_buitenveldert amsterdam_oud_zuid 27.78
+
+vehicle amsterdam_tuindorp_oostzaan amsterdam_bos_en_lommer
+vehicle amsterdam_tuindorp_oostzaan zeeburg
+vehicle noord amsterdam_overamstel
+vehicle westerpark amsterdam_sloterdijk
+vehicle coenplein amsterdam_osdorp
+vehicle amsterdam_osdorp amsterdam_osdorp
+vehicle nieuwemeer amsterdam_slotervaart
+vehicle amsterdam_sloterdijk kadoelen
+vehicle amsterdam_sloterdijk watergraafsmeer
+vehicle amsterdam_hemhavens amsterdam_tuindorp_oostzaan
+vehicle amsterdam_buitenveldert amsterdam_centrum
+vehicle kadoelen amsterdam_hemhavens
+vehicle zeeburg amsterdam_bos_en_lommer
+vehicle durgerdam amsterdam_watergraafsmeer
+vehicle amsterdam_osdorp amsterdam_geuzenveld
+vehicle amsterdam_watergraafsmeer kadoelen
+vehicle durgerdam amsterdam_slotervaart
+vehicle amstel amsterdam_overamstel
+vehicle amsterdam_centrum watergraafsmeer
+vehicle amsterdam_bos_en_lommer amsterdam_bos_en_lommer
+vehicle amsterdam_bos_en_lommer noord
+vehicle amsterdam_centrum zeeburg
+vehicle amsterdam_sloterdijk watergraafsmeer
+vehicle amsterdam_slotervaart amsterdam_buitenveldert
+vehicle amsterdam_sloterdijk amsterdam_slotervaart
+vehicle amsterdam_bos_en_lommer amsterdam_watergraafsmeer
+vehicle coenplein amsterdam_centrum
+vehicle westerpark amsterdam_bos_en_lommer
+vehicle amsterdam_geuzenveld nieuwemeer
+vehicle amsterdam_osdorp amsterdam_oud_zuid
+vehicle durgerdam amsterdam_geuzenveld
+vehicle amsterdam_tuindorp_oostzaan amsterdam_oud_zuid
+vehicle westerpark amsterdam_overamstel
+vehicle zeeburg amsterdam_tuindorp_oostzaan
+vehicle amsterdam_overamstel amsterdam_overamstel
+vehicle amsterdam_hemhavens amsterdam_centrum
+vehicle amsterdam_sloterdijk amsterdam_buitenveldert
+vehicle amsterdam_slotervaart durgerdam
+vehicle amsterdam_slotervaart amsterdam_bos_en_lommer
+vehicle westerpark kadoelen
+vehicle amsterdam_hemhavens amsterdam_bos_en_lommer
+vehicle durgerdam amsterdam_buitenveldert
+vehicle amsterdam_oud_zuid zeeburg
+vehicle amsterdam_geuzenveld noord
+vehicle watergraafsmeer nieuwemeer
+vehicle zeeburg amsterdam_centrum
+vehicle amsterdam_geuzenveld amsterdam_osdorp
+vehicle amsterdam_osdorp amsterdam_centrum
+vehicle amsterdam_bos_en_lommer durgerdam
+vehicle amsterdam_hemhavens nieuwemeer
+vehicle noord amsterdam_oud_zuid
+vehicle coenplein amsterdam_slotervaart
+vehicle watergraafsmeer durgerdam
+vehicle amsterdam_osdorp amsterdam_overamstel
+vehicle amsterdam_slotervaart amsterdam_centrum
+vehicle amsterdam_buitenveldert amstel
+vehicle noord zeeburg
+vehicle amsterdam_buitenveldert amsterdam_oud_zuid
+vehicle amsterdam_overamstel amsterdam_buitenveldert
+vehicle kadoelen amsterdam_watergraafsmeer
+vehicle amsterdam_osdorp amsterdam_tuindorp_oostzaan
+vehicle amsterdam_oud_zuid amsterdam_watergraafsmeer
+vehicle amsterdam_geuzenveld amstel
+vehicle amsterdam_hemhavens amsterdam_oud_zuid
+vehicle amsterdam_centrum amsterdam_slotervaart
+vehicle nieuwemeer amsterdam_slotervaart
+vehicle westerpark noord
+vehicle amsterdam_hemhavens amstel
+vehicle kadoelen coenplein
+vehicle zeeburg amsterdam_geuzenveld
+vehicle watergraafsmeer amsterdam_hemhavens
+vehicle amsterdam_bos_en_lommer amsterdam_buitenveldert
+vehicle nieuwemeer amsterdam_geuzenveld
+vehicle amsterdam_oud_zuid amsterdam_sloterdijk
+vehicle amsterdam_tuindorp_oostzaan amsterdam_bos_en_lommer
+vehicle coenplein amsterdam_sloterdijk
+vehicle amsterdam_bos_en_lommer amsterdam_oud_zuid
+vehicle amsterdam_sloterdijk amsterdam_geuzenveld
+vehicle amsterdam_sloterdijk amsterdam_osdorp
+vehicle zeeburg watergraafsmeer
+vehicle amsterdam_slotervaart amsterdam_overamstel
+vehicle watergraafsmeer amsterdam_centrum
+vehicle zeeburg amsterdam_slotervaart
+vehicle amsterdam_tuindorp_oostzaan nieuwemeer
+vehicle amsterdam_bos_en_lommer amsterdam_watergraafsmeer
+vehicle durgerdam amsterdam_hemhavens
+vehicle amsterdam_buitenveldert amsterdam_oud_zuid
+vehicle amsterdam_osdorp amsterdam_watergraafsmeer
+vehicle westerpark amsterdam_centrum
+vehicle noord kadoelen
+vehicle amsterdam_osdorp zeeburg
+vehicle amsterdam_centrum amsterdam_bos_en_lommer
+vehicle zeeburg nieuwemeer
+vehicle coenplein noord
+vehicle zeeburg amsterdam_geuzenveld
+vehicle amsterdam_hemhavens zeeburg
+vehicle amsterdam_centrum amsterdam_slotervaart
+vehicle amsterdam_centrum westerpark
+vehicle amsterdam_hemhavens amsterdam_osdorp
+vehicle watergraafsmeer amsterdam_watergraafsmeer
+vehicle amsterdam_geuzenveld westerpark
+vehicle amsterdam_slotervaart amsterdam_bos_en_lommer
+vehicle westerpark coenplein
+vehicle amsterdam_bos_en_lommer kadoelen
+vehicle amsterdam_tuindorp_oostzaan nieuwemeer
+vehicle westerpark watergraafsmeer
+vehicle amsterdam_overamstel nieuwemeer
+vehicle amsterdam_hemhavens westerpark
+vehicle watergraafsmeer amsterdam_hemhavens
+vehicle zeeburg amsterdam_bos_en_lommer
+vehicle amsterdam_osdorp amsterdam_watergraafsmeer
+vehicle amsterdam_tuindorp_oostzaan amsterdam_geuzenveld
+vehicle amsterdam_slotervaart watergraafsmeer
+vehicle amsterdam_osdorp amstel
+vehicle noord amsterdam_oud_zuid
+vehicle amsterdam_buitenveldert amsterdam_centrum
+vehicle amsterdam_oud_zuid amsterdam_geuzenveld
+vehicle noord westerpark
+vehicle amsterdam_geuzenveld watergraafsmeer
+vehicle amsterdam_oud_zuid amsterdam_tuindorp_oostzaan
+vehicle zeeburg amsterdam_osdorp
+vehicle amsterdam_oud_zuid watergraafsmeer
+vehicle noord amsterdam_tuindorp_oostzaan
+vehicle amsterdam_centrum durgerdam
+vehicle durgerdam zeeburg
+vehicle amsterdam_sloterdijk watergraafsmeer
+vehicle zeeburg amsterdam_osdorp
+vehicle amstel amsterdam_osdorp
+vehicle amsterdam_oud_zuid kadoelen
+vehicle amsterdam_bos_en_lommer durgerdam
+vehicle amstel amsterdam_centrum
+vehicle kadoelen noord
+vehicle amsterdam_slotervaart durgerdam
+vehicle amsterdam_centrum durgerdam
+vehicle westerpark amsterdam_osdorp
+vehicle amsterdam_buitenveldert durgerdam
+vehicle watergraafsmeer amsterdam_tuindorp_oostzaan
+vehicle amsterdam_oud_zuid watergraafsmeer
+vehicle durgerdam coenplein
+vehicle amsterdam_sloterdijk nieuwemeer
+vehicle amsterdam_buitenveldert zeeburg
+vehicle amsterdam_oud_zuid amsterdam_sloterdijk
+vehicle amsterdam_osdorp kadoelen
+vehicle amsterdam_buitenveldert westerpark
+vehicle amsterdam_osdorp amsterdam_slotervaart
+vehicle amsterdam_sloterdijk amsterdam_watergraafsmeer
+vehicle kadoelen zeeburg
+vehicle amsterdam_centrum kadoelen
+vehicle kadoelen amsterdam_hemhavens
+vehicle amsterdam_tuindorp_oostzaan zeeburg
+vehicle amsterdam_osdorp amsterdam_slotervaart
+vehicle watergraafsmeer amsterdam_geuzenveld
+vehicle amsterdam_bos_en_lommer zeeburg
+vehicle amsterdam_buitenveldert westerpark
+vehicle nieuwemeer amsterdam_oud_zuid
+vehicle westerpark noord
+vehicle coenplein westerpark
+vehicle noord watergraafsmeer
+vehicle zeeburg noord
+vehicle amstel kadoelen
+vehicle amsterdam_bos_en_lommer amsterdam_buitenveldert
+vehicle amsterdam_sloterdijk amsterdam_tuindorp_oostzaan
+vehicle amsterdam_buitenveldert kadoelen
+vehicle amsterdam_tuindorp_oostzaan amsterdam_overamstel
+vehicle amsterdam_watergraafsmeer durgerdam
+vehicle amsterdam_buitenveldert zeeburg
+vehicle kadoelen noord
+vehicle amsterdam_tuindorp_oostzaan amsterdam_buitenveldert
+vehicle amsterdam_hemhavens westerpark
+vehicle noord amsterdam_sloterdijk
+vehicle amsterdam_watergraafsmeer nieuwemeer
+vehicle amsterdam_oud_zuid amsterdam_centrum
+vehicle amsterdam_tuindorp_oostzaan amsterdam_overamstel
+vehicle amsterdam_geuzenveld zeeburg
+vehicle amsterdam_buitenveldert amsterdam_geuzenveld
+vehicle amsterdam_buitenveldert coenplein
+vehicle amsterdam_geuzenveld noord
+vehicle amsterdam_centrum amsterdam_bos_en_lommer
+vehicle amsterdam_geuzenveld amsterdam_geuzenveld
+vehicle amstel amsterdam_sloterdijk
+vehicle durgerdam coenplein
+vehicle zeeburg amsterdam_overamstel
+vehicle coenplein westerpark
+vehicle noord amsterdam_osdorp
+vehicle amsterdam_bos_en_lommer amstel
+vehicle amsterdam_tuindorp_oostzaan amsterdam_bos_en_lommer
+vehicle amsterdam_slotervaart durgerdam
+vehicle amsterdam_watergraafsmeer zeeburg
+vehicle amsterdam_sloterdijk durgerdam
+vehicle amsterdam_buitenveldert kadoelen
+vehicle amsterdam_slotervaart amstel
+vehicle amsterdam_centrum amsterdam_overamstel
+vehicle zeeburg amsterdam_centrum
+vehicle amsterdam_oud_zuid amsterdam_bos_en_lommer
+vehicle amsterdam_oud_zuid coenplein
+vehicle westerpark noord
+vehicle nieuwemeer amsterdam_tuindorp_oostzaan
+vehicle amsterdam_centrum amsterdam_osdorp
+vehicle amsterdam_hemhavens coenplein
+vehicle durgerdam watergraafsmeer
